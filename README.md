@@ -108,10 +108,10 @@ I actively work with modern cloud platforms to build reliable, efficient, and sc
 
 <br/>
 
-🤖 Android &amp; PWA
+🗄️ Databases &amp; Storage
 <br/>
 
-[![My Skills](https://skillicons.dev/icons?i=kotlin,java,gradle,androidstudio,sqlite,ts,js,html,css,tailwind,react,vite,nodejs,supabase,firebase,git,github&perline=8)](https://skillicons.dev)ㅤ
+[![My Skills](https://skillicons.dev/icons?i=sqlite,supabase,mongodb,postgres,mysql,firebase&perline=6)](https://skillicons.dev)ㅤ
 
 </td>
 
@@ -139,6 +139,13 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 
 [![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,tailwind,vue,nuxt,mongodb,prisma,docker&perline=6)](https://skillicons.dev)
 
+<br/>
+
+<strong>🤖 Android &amp; App Development</strong>
+
+<br/>
+
+[![My Skills](https://skillicons.dev/icons?i=kotlin,java,gradle,androidstudio,ts,js,html,css,tailwind,react,nodejs,vite,git,github&perline=7)](https://skillicons.dev)
 
 </td>
 
