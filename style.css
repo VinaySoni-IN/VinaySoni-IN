@@ -792,11 +792,11 @@ body.social-modal-open { overflow: hidden; }
   .cards { grid-template-columns: 1fr; }
   .skill-groups { grid-template-columns: 1fr 1fr; }
   .tech-groups { grid-template-columns: repeat(6, 1fr); align-items: start; }
-  .tech-card:nth-child(1) { grid-column: span 2; }
-  .tech-card:nth-child(2) { grid-column: span 4; }
-  .tech-card:nth-child(3) { grid-column: span 3; }
-  .tech-card:nth-child(4) { grid-column: span 3; }
-  .tech-card:nth-child(5) { grid-column: span 6; }
+  .tech-card:nth-child(1) { grid-column: span 3; }
+  .tech-card:nth-child(2) { grid-column: span 3; }
+  .tech-card:nth-child(3) { grid-column: span 6; }
+  .tech-card:nth-child(4) { grid-column: span 2; }
+  .tech-card:nth-child(5) { grid-column: span 4; }
 }
 
 /* ===== Accessibility ===== */
