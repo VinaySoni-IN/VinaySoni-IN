@@ -123,18 +123,77 @@
     <section class="highlight" id="android-pwa" aria-labelledby="highlight-title">
       <span class="tape tape-c" aria-hidden="true"></span>
       <div class="highlight-droid" aria-hidden="true">
-        <svg viewBox="0 0 120 120" role="presentation">
-          <g fill="#2e9e4f">
-            <path d="M34 22 24 8M86 22l10-14" stroke="#2e9e4f" stroke-width="5" stroke-linecap="round" fill="none"/>
-            <path d="M14 46a46 46 0 0 1 92 0v10H14z"/>
-            <rect x="18" y="60" width="84" height="42" rx="11"/>
-            <rect x="1" y="54" width="12" height="38" rx="6"/>
-            <rect x="107" y="54" width="12" height="38" rx="6" transform="rotate(-14 113 73)"/>
-            <rect x="36" y="106" width="12" height="12" rx="6"/>
-            <rect x="72" y="106" width="12" height="12" rx="6"/>
+        <svg viewBox="0 0 200 224" role="presentation" class="droid">
+          <defs>
+            <linearGradient id="droidSkin" x1="0" y1="0" x2="0.25" y2="1">
+              <stop offset="0" stop-color="#8bf3b6"/>
+              <stop offset="0.45" stop-color="#3ddc84"/>
+              <stop offset="1" stop-color="#1f9b56"/>
+            </linearGradient>
+            <linearGradient id="droidLimb" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#5ce79a"/>
+              <stop offset="1" stop-color="#22a05c"/>
+            </linearGradient>
+            <radialGradient id="droidGloss" cx="0.32" cy="0.22" r="0.62">
+              <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+              <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.08"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="droidHalo" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stop-color="#3ddc84" stop-opacity="0.30"/>
+              <stop offset="1" stop-color="#3ddc84" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="droidShadow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="4"/>
+            </filter>
+          </defs>
+
+          <!-- soft halo behind the mascot -->
+          <circle cx="100" cy="104" r="74" fill="url(#droidHalo)"/>
+
+          <!-- sparkles -->
+          <g class="sparkles" fill="#2e9e4f">
+            <path class="spark s1" d="M30 62l2.2 5.4L37.6 69.6l-5.4 2.2L30 77.2l-2.2-5.4L22.4 69.6l5.4-2.2z"/>
+            <path class="spark s2" d="M168 96l1.8 4.4 4.4 1.8-4.4 1.8-1.8 4.4-1.8-4.4-4.4-1.8 4.4-1.8z" fill="#d8a41a"/>
+            <circle class="spark s3" cx="164" cy="52" r="2.6" fill="#3ddc84"/>
           </g>
-          <circle cx="45" cy="40" r="7" fill="#fbfaf6"/>
-          <circle cx="75" cy="40" r="7" fill="#fbfaf6"/>
+
+          <!-- ground shadow -->
+          <ellipse class="droid-ground" cx="100" cy="208" rx="44" ry="6" fill="#000" opacity="0.13"
+                   filter="url(#droidShadow)"/>
+
+          <g class="droid-body">
+            <!-- antennae -->
+            <path d="M76 58 67 25" stroke="url(#droidLimb)" stroke-width="7" stroke-linecap="round"/>
+            <path d="M124 58 133 25" stroke="url(#droidLimb)" stroke-width="7" stroke-linecap="round"/>
+
+            <!-- head dome -->
+            <path d="M52 96a48 48 0 0 1 96 0z" fill="url(#droidSkin)"/>
+            <path d="M52 96a48 48 0 0 1 96 0z" fill="url(#droidGloss)"/>
+
+            <!-- eyes -->
+            <g class="droid-eyes" fill="#fbfaf6">
+              <ellipse cx="82" cy="76" rx="7.5" ry="8"/>
+              <ellipse cx="118" cy="76" rx="7.5" ry="8"/>
+            </g>
+
+            <!-- body -->
+            <rect x="56" y="106" width="88" height="64" rx="15" fill="url(#droidSkin)"/>
+            <rect x="56" y="106" width="88" height="64" rx="15" fill="url(#droidGloss)"/>
+
+            <!-- legs -->
+            <rect x="69" y="177" width="18" height="27" rx="9" fill="url(#droidLimb)"/>
+            <rect x="113" y="177" width="18" height="27" rx="9" fill="url(#droidLimb)"/>
+
+            <!-- left arm -->
+            <rect x="42" y="112" width="16" height="58" rx="8" fill="url(#droidLimb)"/>
+
+            <!-- right arm: waves hello -->
+            <g class="droid-wave">
+              <rect x="142" y="112" width="16" height="58" rx="8" fill="url(#droidLimb)"/>
+            </g>
+          </g>
+
         </svg>
         <span class="droid-say">Hello!</span>
       </div>
