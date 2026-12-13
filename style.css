@@ -251,22 +251,23 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
   justify-self: center;
   padding: 6px 0 0;
 }
-.highlight-droid.comic { filter: drop-shadow(0 6px 0 rgba(17,17,17,.12)); }
+.highlight-droid.android { width: min(232px, 74%); }
+.highlight-droid.android .droid { filter: drop-shadow(0 10px 18px rgba(31,111,84,.10)); }
 .highlight-droid svg { width: 100%; height: auto; display: block; overflow: visible; }
 
 /* --- mascot motion: wave, bob, blink --- */
 .droid-wave {
   transform-box: view-box;
-  transform-origin: 182px 138px;
+  transform-origin: 193.5px 124px;
   animation: droid-wave 2.6s cubic-bezier(.45,0,.3,1) infinite;
 }
 @keyframes droid-wave {
-  0%, 46%, 100% { transform: rotate(-14deg); }
-  54% { transform: rotate(-44deg); }
-  62% { transform: rotate(-18deg); }
-  70% { transform: rotate(-42deg); }
-  78% { transform: rotate(-20deg); }
-  88% { transform: rotate(-14deg); }
+  0%, 46%, 100% { transform: rotate(-13deg); }
+  54% { transform: rotate(-52deg); }
+  62% { transform: rotate(-17deg); }
+  70% { transform: rotate(-49deg); }
+  78% { transform: rotate(-19deg); }
+  88% { transform: rotate(-13deg); }
 }
 
 .droid-body {
@@ -290,75 +291,36 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
 }
 
 
-/* ===== comic speech balloon ===== */
-.speech {
+/* ===== handwritten hello (the portfolio's own voice) ===== */
+.hello-tag {
   position: absolute;
-  right: -18px;
-  top: -14px;
-  transform: rotate(7deg);
-  animation: say-pop 4.6s ease-in-out infinite;
-}
-.speech span {
-  display: block;
-  font-family: "Bangers", var(--hand), var(--sans);
-  font-weight: 400;
-  font-size: 1.42rem;
-  letter-spacing: .1em;
+  right: -10px;
+  top: 16px;
+  font-family: var(--hand);
+  font-size: 1.85rem;
+  font-weight: 700;
   line-height: 1;
-  color: #12210f;
-  background: #fffdf2;
-  border: 3.5px solid #111;
-  border-radius: 22px 16px 20px 14px / 16px 22px 14px 20px;
-  padding: 10px 15px 8px;
-  box-shadow: 5px 5px 0 #111, 5px 5px 0 1px #111;
-  text-shadow: 1.5px 1.5px 0 #ffe066;
+  color: #1a1a1a;
+  transform: rotate(-7deg);
+  animation: hello-bob 4.6s ease-in-out infinite;
 }
-/* jagged tail pointing at the robot */
-.speech::before,
-.speech::after {
+.hello-tag::after {
   content: "";
   position: absolute;
-  left: 16px;
-  bottom: -19px;
-  width: 0;
-  height: 0;
-  border-style: solid;
+  left: -26px;
+  bottom: -4px;
+  width: 34px;
+  height: 22px;
+  border-bottom: 2.5px solid #1a1a1a;
+  border-left: 2.5px solid #1a1a1a;
+  border-bottom-left-radius: 22px;
+  transform: rotate(14deg);
+  opacity: .75;
 }
-.speech::before {
-  border-width: 22px 20px 0 0;
-  border-color: #111 transparent transparent transparent;
+@keyframes hello-bob {
+  0%, 100% { transform: rotate(-7deg) translateY(0); }
+  50% { transform: rotate(-5deg) translateY(-2px); }
 }
-.speech::after {
-  left: 20px;
-  bottom: -13px;
-  border-width: 15px 14px 0 0;
-  border-color: #fffdf2 transparent transparent transparent;
-}
-@keyframes say-pop {
-  0%, 8% { transform: rotate(7deg) scale(.82); opacity: .55; }
-  15%, 88% { transform: rotate(7deg) scale(1.04); opacity: 1; }
-  96%, 100% { transform: rotate(7deg) scale(.98); opacity: .85; }
-}
-
-/* comic ornaments + burst */
-.comic-stars .cs,
-.tw1, .tw2 { transform-box: fill-box; transform-origin: center; }
-.cs1, .tw1 { animation: cs-twinkle 2.8s ease-in-out infinite; }
-.cs2, .tw2 { animation: cs-twinkle 2.2s ease-in-out .6s infinite; }
-@keyframes cs-twinkle {
-  0%, 100% { transform: scale(.6) rotate(-12deg); opacity: .45; }
-  50% { transform: scale(1.1) rotate(14deg); opacity: 1; }
-}
-.burst {
-  transform-box: view-box;
-  transform-origin: 130px 130px;
-  animation: burst-breathe 6s ease-in-out infinite;
-}
-@keyframes burst-breathe {
-  0%, 100% { transform: scale(1) rotate(0deg); }
-  50% { transform: scale(1.035) rotate(2.5deg); }
-}
-
 
 .highlight .eyebrow { margin-bottom: 6px; }
 .highlight h2 { font-size: clamp(1.35rem, 5vw, 1.9rem); margin-bottom: 10px; }
