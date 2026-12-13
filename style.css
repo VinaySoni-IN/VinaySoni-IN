@@ -206,6 +206,66 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
 }
 .cv-btn:hover, .cv-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--yellow); outline: none; }
 
+/* ===== Role chips: Android App Developer / PWA Builder ===== */
+.roles {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 12px 0 0;
+}
+.role-chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+  padding: 7px 14px 7px 11px;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  background: #fff;
+  box-shadow: 3px 3px 0 var(--line);
+  transform: rotate(-.8deg);
+}
+.role-chip svg { width: 18px; height: 18px; flex: none; }
+.role-android { color: #fff; background: var(--green); box-shadow: 3px 3px 0 #1c6b39; }
+.role-android svg { color: #fff; }
+.role-pwa { color: var(--ink); background: #8fd6ee; box-shadow: 3px 3px 0 #4f9ebd; transform: rotate(.8deg); }
+.role-chip:nth-child(2) { transform: rotate(.9deg); }
+
+/* ===== Android + PWA highlight block ===== */
+.highlight {
+  position: relative;
+  display: grid;
+  gap: 18px;
+  align-items: center;
+  background: #fbfaf6;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 26px 18px 22px;
+  margin: 0 0 34px;
+  box-shadow: 6px 6px 0 var(--green);
+  transform: rotate(-.35deg);
+}
+.tape-c {
+  top: -14px; right: 34px;
+  background: repeating-linear-gradient(45deg, rgba(46,158,79,.85) 0 8px, rgba(74,190,110,.85) 8px 16px);
+}
+.highlight-droid { position: relative; width: min(190px, 62%); justify-self: center; }
+.highlight-droid svg { width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(0,0,0,.12)); }
+.droid-say {
+  position: absolute; right: -6px; top: -4px;
+  font-family: var(--hand); font-size: 1.4rem; font-weight: 700; color: var(--green);
+  background: #fff; border: 2px solid var(--green); border-radius: 999px;
+  padding: 0 10px; transform: rotate(7deg);
+}
+.highlight .eyebrow { margin-bottom: 6px; }
+.highlight h2 { font-size: clamp(1.35rem, 5vw, 1.9rem); margin-bottom: 10px; }
+.highlight p { margin: 0 0 10px; color: var(--muted); font-size: .95rem; }
+.highlight p em { color: var(--ink); font-style: italic; font-weight: 600; }
+.highlight p.chips { margin-bottom: 0; }
+@media (min-width: 760px) {
+  .highlight { grid-template-columns: 210px 1fr; gap: 28px; padding: 28px 30px 26px; }
+}
+
+/* extra stickies */
+.s-android { background: #a7e3b0; transform: rotate(-2deg); border-radius: 14px 2px 2px 2px; min-height: 84px; font-size: 1.15rem; }
+.s-pwa { background: #8fd6ee; transform: rotate(2deg); border-radius: 2px 14px 2px 2px; min-height: 84px; font-size: 1.15rem; }
+
 /* ===== Ticker ===== */
 .ticker {
   overflow: hidden;
@@ -230,9 +290,11 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
 
 /* ===== Stats ===== */
 .stats {
-  list-style: none; margin: 0 0 34px; padding: 0;
+  list-style: none; margin: 0 0 30px; padding: 0;
   display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
 }
+.stats li:nth-child(5) { grid-column: 1 / -1; }
+.stats li:nth-child(5) strong { font-size: 1.5rem; }
 .stats li {
   background: #fff;
   border: 2px solid var(--ink);
@@ -241,6 +303,7 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
   box-shadow: 4px 4px 0 var(--yellow);
 }
 .stats li:nth-child(2) { transform: rotate(.8deg); }
+.stats li:nth-child(5) { transform: rotate(-.4deg); }
 .stats li:nth-child(3) { transform: rotate(-.6deg); }
 .stats strong { display: block; font-size: 1.9rem; font-weight: 800; line-height: 1.05; letter-spacing: -.02em; }
 .stats span { font-size: .8rem; color: var(--muted); font-weight: 600; }
@@ -662,7 +725,11 @@ body.social-modal-open { overflow: hidden; }
   .note { grid-template-columns: 320px 1fr; padding: 26px; gap: 26px; }
   .photo-wrap { width: 100%; align-self: start; }
 
-  .stats { grid-template-columns: repeat(4, 1fr); }
+  .stats { grid-template-columns: repeat(5, 1fr); }
+  .stats li:nth-child(5) { grid-column: auto; }
+  .stats li:nth-child(5) strong { font-size: 1.55rem; }
+  .stats strong { font-size: 1.6rem; }
+  .stats span { font-size: .74rem; }
 
   .grid { grid-template-columns: 1fr 1fr; gap: 44px; }
   .cards { grid-template-columns: 1fr; }
