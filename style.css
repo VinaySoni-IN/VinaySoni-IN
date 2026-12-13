@@ -252,7 +252,7 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
   padding: 6px 0 0;
 }
 .highlight-droid.android { width: min(232px, 74%); }
-.highlight-droid.android .droid { filter: drop-shadow(0 10px 18px rgba(31,111,84,.10)); }
+.highlight-droid.android .droid { filter: none; }
 .highlight-droid svg { width: 100%; height: auto; display: block; overflow: visible; }
 
 /* --- mascot motion: wave, bob, blink --- */
@@ -303,19 +303,6 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
   color: #1a1a1a;
   transform: rotate(-7deg);
   animation: hello-bob 4.6s ease-in-out infinite;
-}
-.hello-tag::after {
-  content: "";
-  position: absolute;
-  left: -26px;
-  bottom: -4px;
-  width: 34px;
-  height: 22px;
-  border-bottom: 2.5px solid #1a1a1a;
-  border-left: 2.5px solid #1a1a1a;
-  border-bottom-left-radius: 22px;
-  transform: rotate(14deg);
-  opacity: .75;
 }
 @keyframes hello-bob {
   0%, 100% { transform: rotate(-7deg) translateY(0); }

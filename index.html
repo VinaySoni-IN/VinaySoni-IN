@@ -125,19 +125,11 @@
       <div class="highlight-droid android" aria-hidden="true">
         <svg viewBox="0 0 240 250" role="presentation" class="droid">
           <defs>
-            <!-- official Android green, kept flat like the real mark -->
-            <radialGradient id="droidGlow" cx="0.5" cy="0.5" r="0.5">
-              <stop offset="0" stop-color="#3ddc84" stop-opacity="0.20"/>
-              <stop offset="0.65" stop-color="#3ddc84" stop-opacity="0.05"/>
-              <stop offset="1" stop-color="#3ddc84" stop-opacity="0"/>
-            </radialGradient>
+            <!-- flat fills only, like the real mark -->
             <filter id="droidSoft" x="-30%" y="-30%" width="160%" height="160%">
               <feGaussianBlur stdDeviation="4"/>
             </filter>
           </defs>
-
-          <!-- soft field behind the mark -->
-          <circle cx="120" cy="118" r="92" fill="url(#droidGlow)"/>
 
           <g class="droid-body" fill="#3ddc84">
             <!-- antennae: straight, angled outward, round caps -->
