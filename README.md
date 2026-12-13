@@ -8,8 +8,8 @@
 
 <div align="center">
   <p>
-    <img src="https://img.shields.io/badge/%F0%9F%A4%96%20Android%20App%20Developer-2e9e4f?style=for-the-badge&logo=android&logoColor=white" alt="Android App Developer">
-    <img src="https://img.shields.io/badge/%F0%9F%93%B2%20PWA%20Builder-1f6f54?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA Builder">
+    <img src="https://img.shields.io/badge/Android%20App%20Developer-2e9e4f?style=for-the-badge&logo=android&logoColor=white" alt="Android App Developer">
+    <img src="https://img.shields.io/badge/PWA%20Builder-1f6f54?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA Builder">
   </p>
   <p><strong>Portfolio · 2026</strong> — I build apps that get <em>installed</em>, not bookmarked.</p>
 </div>
@@ -40,7 +40,7 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
   <p><em>The thing I'm known for: apps that get installed, not bookmarked.</em></p>
   <p>
     <a href="https://github.com/VinaySoni-IN?tab=repositories"><img src="https://img.shields.io/badge/Shipped-5%20Android%20%26%20PWA%20Apps-2e9e4f?style=flat-square&logoColor=white" alt="Shipped apps"></a>
-    <img src="https://img.shields.io/badge/Android-Trusted%20Web%20Activity-3ddc84?style=flat-square&logo=android&logoColor=06130c" alt="Trusted Web Activity">
+    <img src="https://img.shields.io/badge/Android-Trusted%20Web%20Activity-3ddc84?style=flat-square&logo=android&logoColor=ffffff" alt="Trusted Web Activity">
     <img src="https://img.shields.io/badge/Android-Capacitor%20APK-119eff?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor APK">
     <img src="https://img.shields.io/badge/PWA-Installable%20App-5a4ff3?style=flat-square&logo=pwa&logoColor=white" alt="Installable PWA">
   </p>
@@ -58,9 +58,9 @@ packages, with the manifest, icons and install flow that make them feel at home 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=06130c)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=000000)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Trusted Web Activity](https://img.shields.io/badge/TWA-Bubblewrap-2e9e4f?style=flat-square&logo=android&logoColor=white)
+![Trusted Web Activity](https://img.shields.io/badge/TWA-Bubblewrap-3ddc84?style=flat-square&logo=android&logoColor=ffffff)
 
 </td>
 <td width="50%" valign="top">
