@@ -8,8 +8,8 @@
 
 <div align="center">
   <p>
-    <img src="https://img.shields.io/badge/%F0%9F%A4%96%20Android%20App%20Developer-3ddc84-3ddc84?style=for-the-badge&labelColor=111827&logo=android&logoColor=0b1310" alt="Android App Developer">
-    <img src="https://img.shields.io/badge/%F0%9F%93%B2%20PWA%20Builder-6d28d9-6d28d9?style=for-the-badge&labelColor=111827&logo=pwa&logoColor=ffffff" alt="PWA Builder">
+    <img src="https://img.shields.io/badge/%F0%9F%A4%96%20Android%20App%20Developer-2e9e4f?style=for-the-badge&logo=android&logoColor=white" alt="Android App Developer">
+    <img src="https://img.shields.io/badge/%F0%9F%93%B2%20PWA%20Builder-1f6f54?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA Builder">
   </p>
   <p><strong>Portfolio · 2026</strong> — I build apps that get <em>installed</em>, not bookmarked.</p>
 </div>
@@ -17,8 +17,8 @@
 <div align="center">
   <p><strong>Hey there!</strong> 👋 I'm Vinay Soni — a <strong>Computer Science &amp; Engineering student</strong>, <strong>Android app developer</strong> and <strong>PWA builder</strong>, tinkering with software and electronics in Balaghat, MP.</p>
   <p>
-    <a href="https://vinaysoni-in.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Website-047857?style=flat-square&labelColor=111827&logo=googlechrome&logoColor=ffffff" alt="Portfolio"></a>
-    <a href="mailto:vinay.sanjaysoni@outlook.com"><img src="https://img.shields.io/badge/Email-Write%20To%20Me-b45309?style=flat-square&labelColor=111827&logo=maildotru&logoColor=ffffff" alt="Email"></a>
+    <a href="https://vinaysoni-in.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Website-1f6f54?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+    <a href="mailto:vinay.sanjaysoni@outlook.com"><img src="https://img.shields.io/badge/Email-Write%20To%20Me-b33a26?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
   </p>
 </div>
 
@@ -30,8 +30,8 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
 </div>
 
 <p align="center">
-  <a href="https://www.instagram.com/vinaysoni.in"><img src="https://img.shields.io/badge/Instagram-@vinaysoni.in-be123c?style=flat-square&labelColor=111827&logo=instagram&logoColor=ffffff" alt="Instagram" /></a>
-  <a href="https://wa.me/+918989031351"><img src="https://img.shields.io/badge/WhatsApp-%2B91%2089890%2031351-15803d?style=flat-square&labelColor=111827&logo=whatsapp&logoColor=ffffff" alt="WhatsApp" /></a>
+  <a href="https://www.instagram.com/vinaysoni.in"><img src="https://img.shields.io/badge/Instagram-@vinaysoni.in-e1306c?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://wa.me/+918989031351"><img src="https://img.shields.io/badge/WhatsApp-%2B91%2089890%2031351-075E54?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 
 ## 🤖 Android App Developer &nbsp;·&nbsp; 📲 PWA Builder
@@ -39,10 +39,10 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
 <div align="center">
   <p><em>The thing I'm known for: apps that get installed, not bookmarked.</em></p>
   <p>
-    <a href="https://github.com/VinaySoni-IN?tab=repositories"><img src="https://img.shields.io/badge/Shipped-5%20Android%20%26%20PWA%20Apps-3ddc84?style=flat-square&labelColor=111827&logoColor=0b1310" alt="Shipped apps"></a>
-    <img src="https://img.shields.io/badge/Android-Trusted%20Web%20Activity-15803d?style=flat-square&labelColor=111827&logo=android&logoColor=ffffff" alt="Trusted Web Activity">
-    <img src="https://img.shields.io/badge/Android-Capacitor%20APK-0369a1?style=flat-square&labelColor=111827&logo=capacitor&logoColor=ffffff" alt="Capacitor APK">
-    <img src="https://img.shields.io/badge/PWA-Installable%20App-6d28d9?style=flat-square&labelColor=111827&logo=pwa&logoColor=ffffff" alt="Installable PWA">
+    <a href="https://github.com/VinaySoni-IN?tab=repositories"><img src="https://img.shields.io/badge/Shipped-5%20Android%20%26%20PWA%20Apps-2e9e4f?style=flat-square&logoColor=white" alt="Shipped apps"></a>
+    <img src="https://img.shields.io/badge/Android-Trusted%20Web%20Activity-3ddc84?style=flat-square&logo=android&logoColor=06130c" alt="Trusted Web Activity">
+    <img src="https://img.shields.io/badge/Android-Capacitor%20APK-119eff?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor APK">
+    <img src="https://img.shields.io/badge/PWA-Installable%20App-5a4ff3?style=flat-square&logo=pwa&logoColor=white" alt="Installable PWA">
   </p>
 </div>
 
@@ -55,12 +55,12 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
 I package and ship apps for real phones — offline-first web builds wrapped as native
 packages, with the manifest, icons and install flow that make them feel at home on Android.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=ffffff)
-![Java](https://img.shields.io/badge/Java-b45309?style=flat-square&logo=openjdk&logoColor=ffffff)
-![Capacitor](https://img.shields.io/badge/Capacitor-0369a1?style=flat-square&logo=capacitor&logoColor=ffffff)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3ddc84?style=flat-square&logo=androidstudio&logoColor=0b1310)
-![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=ffffff)
-![Trusted Web Activity](https://img.shields.io/badge/TWA-Bubblewrap-15803d?style=flat-square&labelColor=111827&logo=android&logoColor=ffffff)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=06130c)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Trusted Web Activity](https://img.shields.io/badge/TWA-Bubblewrap-2e9e4f?style=flat-square&logo=android&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
@@ -70,10 +70,10 @@ packages, with the manifest, icons and install flow that make them feel at home 
 Installable, offline-first web apps: service workers that survive airplane mode, storage that
 lives on the device, and an install prompt people actually tap.
 
-![Web App Manifest](https://img.shields.io/badge/Web%20App%20Manifest-6d28d9?style=flat-square&logo=pwa&logoColor=ffffff)
-![Service Worker](https://img.shields.io/badge/Service%20Worker-3ddc84?style=flat-square&logo=mockserviceworker&logoColor=0b1310)
-![IndexedDB](https://img.shields.io/badge/IndexedDB-0f766e?style=flat-square&logo=sqlite&logoColor=ffffff)
-![Lighthouse](https://img.shields.io/badge/Lighthouse-4338ca?style=flat-square&logo=lighthouse&logoColor=ffffff)
+![Web App Manifest](https://img.shields.io/badge/Web%20App%20Manifest-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+![Service Worker](https://img.shields.io/badge/Service%20Worker-2e9e4f?style=flat-square&logo=mockserviceworker&logoColor=white)
+![IndexedDB](https://img.shields.io/badge/IndexedDB-f5d76e?style=flat-square&logo=sqlite&logoColor=6b5300)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
 
 </td>
 </tr>
