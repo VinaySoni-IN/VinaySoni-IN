@@ -55,11 +55,11 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
 I package and ship apps for real phones — offline-first web builds wrapped as native
 packages, with the manifest, icons and install flow that make them feel at home on Android.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF-7F52FF?style=flat-square&labelColor=111827&logo=kotlin&logoColor=ffffff)
-![Java](https://img.shields.io/badge/Java-b45309-b45309?style=flat-square&labelColor=111827&logo=openjdk&logoColor=ffffff)
-![Capacitor](https://img.shields.io/badge/Capacitor-0369a1-0369a1?style=flat-square&labelColor=111827&logo=capacitor&logoColor=ffffff)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3ddc84-3ddc84?style=flat-square&labelColor=111827&logo=androidstudio&logoColor=0b1310)
-![SQLite](https://img.shields.io/badge/SQLite-334155-334155?style=flat-square&labelColor=111827&logo=sqlite&logoColor=ffffff)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=ffffff)
+![Java](https://img.shields.io/badge/Java-b45309?style=flat-square&logo=openjdk&logoColor=ffffff)
+![Capacitor](https://img.shields.io/badge/Capacitor-0369a1?style=flat-square&logo=capacitor&logoColor=ffffff)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3ddc84?style=flat-square&logo=androidstudio&logoColor=0b1310)
+![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=ffffff)
 ![Trusted Web Activity](https://img.shields.io/badge/TWA-Bubblewrap-15803d?style=flat-square&labelColor=111827&logo=android&logoColor=ffffff)
 
 </td>
@@ -70,10 +70,10 @@ packages, with the manifest, icons and install flow that make them feel at home 
 Installable, offline-first web apps: service workers that survive airplane mode, storage that
 lives on the device, and an install prompt people actually tap.
 
-![Web App Manifest](https://img.shields.io/badge/Web%20App%20Manifest-6d28d9-6d28d9?style=flat-square&labelColor=111827&logo=pwa&logoColor=ffffff)
-![Service Worker](https://img.shields.io/badge/Service%20Worker-3ddc84-3ddc84?style=flat-square&labelColor=111827&logo=mockserviceworker&logoColor=0b1310)
-![IndexedDB](https://img.shields.io/badge/IndexedDB-0f766e-0f766e?style=flat-square&labelColor=111827&logo=sqlite&logoColor=ffffff)
-![Lighthouse](https://img.shields.io/badge/Lighthouse-4338ca-4338ca?style=flat-square&labelColor=111827&logo=lighthouse&logoColor=ffffff)
+![Web App Manifest](https://img.shields.io/badge/Web%20App%20Manifest-6d28d9?style=flat-square&logo=pwa&logoColor=ffffff)
+![Service Worker](https://img.shields.io/badge/Service%20Worker-3ddc84?style=flat-square&logo=mockserviceworker&logoColor=0b1310)
+![IndexedDB](https://img.shields.io/badge/IndexedDB-0f766e?style=flat-square&logo=sqlite&logoColor=ffffff)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-4338ca?style=flat-square&logo=lighthouse&logoColor=ffffff)
 
 </td>
 </tr>
