@@ -138,7 +138,7 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 
 <br/>
 
-[![My Skills](https://skillicons.dev/icons?i=kotlin,java,gradle,androidstudio,jetpackcompose,android,sqlite,capacitor,pwa,ts,js,html,css,tailwind,react,vite,nodejs,firebase,git,github&perline=7)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=kotlin,java,gradle,androidstudio,sqlite,ts,js,html,css,tailwind,react,vite,nodejs,supabase,firebase,git,github&perline=8)](https://skillicons.dev)
 
 </td>
 
