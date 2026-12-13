@@ -40,8 +40,8 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
   <p><em>The thing I'm known for: apps that get installed, not bookmarked.</em></p>
   <p>
     <a href="https://github.com/VinaySoni-IN?tab=repositories"><img src="https://img.shields.io/badge/shipped-5%20Android%20%26%20PWA%20apps-2e9e4f?style=flat-square&labelColor=ffffff" alt="Shipped apps"></a>
-    <a href="https://github.com/VinaySoni-IN/Collection-Sathi"><img src="https://img.shields.io/badge/Android-Trusted%20Web%20Activity-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Trusted Web Activity"></a>
-    <a href="https://github.com/VinaySoni-IN/Aadeeksha-Management-Desk"><img src="https://img.shields.io/badge/Android-Capacitor%20APK-119eff?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor APK"></a>
+    <img src="https://img.shields.io/badge/Android-Trusted%20Web%20Activity-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Trusted Web Activity">
+    <img src="https://img.shields.io/badge/Android-Capacitor%20APK-119eff?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor APK">
     <img src="https://img.shields.io/badge/PWA-installable-5a4ff3?style=flat-square&logo=pwa&logoColor=white" alt="Installable PWA">
   </p>
 </div>
@@ -101,13 +101,6 @@ I actively work with modern cloud platforms to build reliable, efficient, and sc
 
 — Vinay Sanjay Soni
 
-🤖 Android &amp; PWA
-<br/>
-
-[![My Skills](https://skillicons.dev/icons?i=kotlin,java,android,capacitor,pwa&perline=5)](https://skillicons.dev)
-
-<br/>
-
 ☁️ Cloud Platforms &amp; Infrastructure Experience
 <br/>
 
@@ -138,6 +131,14 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 <br/>
 
 [![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,tailwind,vue,nuxt,mongodb,prisma,docker&perline=6)](https://skillicons.dev)
+
+<br/>
+
+<strong>🤖 Android &amp; PWA</strong>
+
+<br/>
+
+[![My Skills](https://skillicons.dev/icons?i=kotlin,java,android,capacitor,pwa&perline=5)](https://skillicons.dev)
 
 </td>
 
