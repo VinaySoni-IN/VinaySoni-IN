@@ -517,7 +517,7 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
 /* ===== Tech stack ===== */
 .tech { margin-top: 14px; }
 .tech-intro { margin: -6px 0 16px; color: var(--muted); }
-.tech-groups { display: grid; gap: 16px; }
+.tech-groups { display: grid; gap: 16px; grid-template-columns: 1fr; }
 .tech-card {
   background: #fff;
   border: 2px solid var(--ink);
@@ -791,7 +791,12 @@ body.social-modal-open { overflow: hidden; }
   .grid { grid-template-columns: 1fr 1fr; gap: 44px; }
   .cards { grid-template-columns: 1fr; }
   .skill-groups { grid-template-columns: 1fr 1fr; }
-  .tech-groups { grid-template-columns: 1fr 1.7fr 1.4fr; align-items: start; }
+  .tech-groups { grid-template-columns: repeat(6, 1fr); align-items: start; }
+  .tech-card:nth-child(1) { grid-column: span 2; }
+  .tech-card:nth-child(2) { grid-column: span 4; }
+  .tech-card:nth-child(3) { grid-column: span 3; }
+  .tech-card:nth-child(4) { grid-column: span 3; }
+  .tech-card:nth-child(5) { grid-column: span 6; }
 }
 
 /* ===== Accessibility ===== */
