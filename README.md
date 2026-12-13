@@ -58,7 +58,7 @@ packages, with the manifest, icons and install flow that make them feel at home 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-2e9e4f?style=flat-square&logo=androidstudio&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-2e9e4f?style=flat-square&logo=android&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Trusted Web Activity](https://img.shields.io/badge/TWA-Bubblewrap-2e9e4f?style=flat-square&logo=android&logoColor=white)
 
@@ -138,7 +138,7 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 
 <br/>
 
-[![My Skills](https://skillicons.dev/icons?i=kotlin,java,android,capacitor,pwa&perline=5)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=kotlin,java,gradle,androidstudio,jetpackcompose,android,sqlite,capacitor,pwa,ts,js,html,css,tailwind,react,vite,nodejs,firebase,git,github&perline=7)](https://skillicons.dev)
 
 </td>
 
