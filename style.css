@@ -221,7 +221,8 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
   box-shadow: 3px 3px 0 var(--line);
   transform: rotate(-.8deg);
 }
-.role-chip svg { width: 18px; height: 18px; flex: none; }
+.role-chip svg { width: 20px; height: 20px; flex: none; }
+.role-android .droid-mark { color: #10331f; }
 .role-android { color: #0d1a12; background: #8be9b4; box-shadow: 3px 3px 0 #2e9e4f; }
 .role-android svg { color: #0d1a12; }
 .role-pwa { color: var(--ink); background: #8fd6ee; box-shadow: 3px 3px 0 #4f9ebd; transform: rotate(.8deg); }
