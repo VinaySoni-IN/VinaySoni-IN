@@ -40,7 +40,6 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
   <p><em>The thing I'm known for: apps that get installed, not bookmarked.</em></p>
   <p>
     <a href="https://github.com/VinaySoni-IN?tab=repositories"><img src="https://img.shields.io/badge/Shipped-5%20Android%20%26%20PWA%20Apps-2e9e4f?style=flat-square&logo=android&logoColor=white" alt="Shipped apps"></a>
-    <img src="https://img.shields.io/badge/Android-Trusted%20Web%20Activity-2e9e4f?style=flat-square&logo=android&logoColor=white" alt="Trusted Web Activity">
     <img src="https://img.shields.io/badge/Android-Capacitor%20APK-119eff?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor APK">
     <img src="https://img.shields.io/badge/PWA-Installable%20App-5a4ff3?style=flat-square&logo=pwa&logoColor=white" alt="Installable PWA">
   </p>
@@ -74,6 +73,7 @@ lives on the device, and an install prompt people actually tap.
 ![Service Worker](https://img.shields.io/badge/Service%20Worker-2e9e4f?style=flat-square&logo=mockserviceworker&logoColor=white)
 ![IndexedDB](https://img.shields.io/badge/IndexedDB-0f766e?style=flat-square&logo=sqlite&logoColor=white)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
+![Android-Trusted-Web-Activity](https://img.shields.io/badge/Android-Trusted%20Web%20Activity-2e9e4f?style=flat-square&logo=android&logoColor=white)
 
 </td>
 </tr>
