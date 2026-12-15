@@ -17,7 +17,7 @@
 <div align="center">
   <p><strong>Hey there!</strong> 👋 I'm Vinay Soni — a <strong>Computer Science &amp; Engineering student</strong>, <strong>Android app developer</strong> and <strong>PWA builder</strong>, tinkering with software and electronics in Balaghat, MP.</p>
   <p>
-    <a href="https://vinaysoni-in.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Website-1f6f54?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+    <a href="https://vinaysoni-com.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Website-1f6f54?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
     <a href="mailto:vinay.sanjaysoni@outlook.com"><img src="https://img.shields.io/badge/Email-Write%20To%20Me-b33a26?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
   </p>
 </div>
