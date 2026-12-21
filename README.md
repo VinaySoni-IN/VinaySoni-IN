@@ -32,6 +32,7 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
 <p align="center">
   <a href="https://www.instagram.com/vinaysoni.in"><img src="https://img.shields.io/badge/Instagram-@vinaysoni.in-e1306c?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://wa.me/+918989031351"><img src="https://img.shields.io/badge/WhatsApp-%2B91%2089890%2031351-075E54?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://in.linkedin.com/in/vinay-soni-2a85aa456"><img src="https://img.shields.io/badge/LinkedIn-Vinay%20Soni-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ## 🤖 Android App Developer &nbsp;·&nbsp; 📲 PWA Builder
