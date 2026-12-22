@@ -35,7 +35,7 @@ I don’t just write code — I architect platforms, lead teams, and shape techn
   <a href="https://in.linkedin.com/in/vinay-soni-2a85aa456"><img src="./assets/img/linkedin-pill.svg" alt="LinkedIn — Vinay Soni" /></a>
 </p>
 
-## 🤖 Android App Developer &nbsp;·&nbsp; 📲 PWA Builder
+# <div align="center">🤖 Android App Developer &nbsp;·&nbsp; 📲 PWA Builder</div>
 
 <div align="center">
   <p><em>The thing I'm known for: apps that get installed, not bookmarked.</em></p>
