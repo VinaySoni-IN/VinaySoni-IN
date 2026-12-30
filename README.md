@@ -105,14 +105,14 @@ I actively work with modern cloud platforms to build reliable, efficient, and sc
 ☁️ Cloud Platforms &amp; Infrastructure Experience
 <br/>
 
-[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,firebase&perline=5)](https://skillicons.dev)ㅤ
+<img src="./assets/icons/bw/sprites/cloud.svg" alt="AWS, Google Cloud, Azure and Firebase icons" width="216" height="48">
 
 <br/>
 
 🗄️ Databases &amp; Storage
 <br/>
 
-[![My Skills](https://skillicons.dev/icons?i=sqlite,supabase,mongodb,postgres,mysql,firebase&perline=6)](https://skillicons.dev)ㅤ
+<img src="./assets/icons/bw/sprites/databases.svg" alt="SQLite, Supabase, MongoDB, PostgreSQL, MySQL and Firebase icons" width="328" height="48">
 
 </td>
 
@@ -128,7 +128,7 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 
 <br/>
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,java,python,ruby,cs,net,php,go,swift,kotlin,rust,haskell,perl,dart,crystal&perline=5)](https://skillicons.dev)
+<img src="./assets/icons/bw/sprites/backend.svg" alt="Back-end and core technologies icons" width="272" height="160">
 
 <br/>
 <hr/>
@@ -138,7 +138,7 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 
 <br/>
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,tailwind,vue,nuxt,mongodb,prisma,docker&perline=6)](https://skillicons.dev)
+<img src="./assets/icons/bw/sprites/master.svg" alt="JavaScript, TypeScript, HTML, CSS, C, C++, Tailwind CSS, Vue, Nuxt, MongoDB, Prisma and Docker icons" width="328" height="104">
 
 <br/>
 
@@ -146,7 +146,7 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 
 <br/>
 
-[![My Skills](https://skillicons.dev/icons?i=kotlin,java,gradle,androidstudio,ts,js,html,css,tailwind,react,nodejs,vite,git,github&perline=7)](https://skillicons.dev)
+<img src="./assets/icons/bw/sprites/android.svg" alt="Android and app development icons" width="384" height="104">
 
 </td>
 

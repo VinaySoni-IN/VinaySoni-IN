@@ -544,7 +544,7 @@ h1 { font-size: clamp(1.9rem, 8vw, 3rem); font-weight: 800; letter-spacing: -.02
   transition: transform .15s ease, background .15s ease;
 }
 .tiles li:hover { transform: translateY(-3px) rotate(-1deg); background: var(--yellow); }
-.tiles img { width: 44px; height: 44px; }
+.tiles img { width: 44px; height: 44px; filter: grayscale(1); }
 .tiles span { font-size: .7rem; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
 
 /* ===== Quote ===== */
