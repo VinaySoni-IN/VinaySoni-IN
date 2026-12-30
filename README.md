@@ -103,16 +103,12 @@ I actively work with modern cloud platforms to build reliable, efficient, and sc
 — Vinay Sanjay Soni
 
 ☁️ Cloud Platforms &amp; Infrastructure Experience
-<br/>
 
-<img src="./assets/icons/bw/sprites/cloud.svg" alt="AWS, Google Cloud, Azure and Firebase icons" width="216" height="48">
-
-<br/>
+<p><img src="./assets/icons/bw/sprites/cloud.svg" alt="AWS, Google Cloud, Azure and Firebase icons" width="216" height="48"></p>
 
 🗄️ Databases &amp; Storage
-<br/>
 
-<img src="./assets/icons/bw/sprites/databases.svg" alt="SQLite, Supabase, MongoDB, PostgreSQL, MySQL and Firebase icons" width="328" height="48">
+<p><img src="./assets/icons/bw/sprites/databases.svg" alt="SQLite, Supabase, MongoDB, PostgreSQL, MySQL and Firebase icons" width="328" height="48"></p>
 
 </td>
 
@@ -122,31 +118,19 @@ I actively work with modern cloud platforms to build reliable, efficient, and sc
 
 My technical expertise covers a broad spectrum of back-end and system-level technologies, allowing me to architect clean, scalable, and production-ready solutions across diverse environments.
 
-<br/>
-
 <strong>Back-End & Core Technologies</strong>
 
-<br/>
+<p><img src="./assets/icons/bw/sprites/backend.svg" alt="Back-end and core technologies icons" width="272" height="160"></p>
 
-<img src="./assets/icons/bw/sprites/backend.svg" alt="Back-end and core technologies icons" width="272" height="160">
-
-<br/>
 <hr/>
-<br/>
 
 <strong>Things I Master</strong>
 
-<br/>
-
-<img src="./assets/icons/bw/sprites/master.svg" alt="JavaScript, TypeScript, HTML, CSS, C, C++, Tailwind CSS, Vue, Nuxt, MongoDB, Prisma and Docker icons" width="328" height="104">
-
-<br/>
+<p><img src="./assets/icons/bw/sprites/master.svg" alt="JavaScript, TypeScript, HTML, CSS, C, C++, Tailwind CSS, Vue, Nuxt, MongoDB, Prisma and Docker icons" width="328" height="104"></p>
 
 <strong>🤖 Android &amp; App Development</strong>
 
-<br/>
-
-<img src="./assets/icons/bw/sprites/android.svg" alt="Android and app development icons" width="384" height="104">
+<p><img src="./assets/icons/bw/sprites/android.svg" alt="Android and app development icons" width="384" height="104"></p>
 
 </td>
 
