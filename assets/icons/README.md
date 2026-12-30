@@ -23,8 +23,15 @@ python3 tools/generate-bw-icons.py
 alignment match the original rows and scale as a unit on narrow screens.
 The single-icon `bw/<slug>.svg` files are generated too.
 
+Selected icons stay in their original colours in both places (owner's picks:
+`python`, `js`, `html`, `css`, `c`, `cpp`, `firebase`, `supabase`, `git`,
+`github` — see `KEEP_COLOR` in `tools/generate-bw-icons.py`): in the sprites
+they sit outside the filtered group, and on the website they carry
+`class="keep-color"`. All other icons are black & white; the single-icon
+`bw/<slug>.svg` files are grayscale for every icon.
+
 On the website (`index.html` + `style.css`) the originals are used directly with
-`.tiles img { filter: grayscale(1); }`.
+`.tiles img { filter: grayscale(1); }` and `.tiles img.keep-color { filter: none; }`.
 
 - Files are the **light-theme** variant where the source repo provides one.
 - File names are the slugs used by the page (`js`, `ts`, `tailwind`, `postgres`,

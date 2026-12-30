@@ -19,6 +19,10 @@ with an 8px gap on the original per-line grid. As one image, a sprite
 keeps its original size/alignment and scales as a unit on narrow
 screens, instead of the individual <img> tags wrapping per-icon.
 Internal ids are prefixed per icon so combined sprites cannot collide.
+Icons in KEEP_COLOR (owner-selected) are placed outside the filtered
+group in sprites, so they stay in their original colours; the
+single-icon bw/ files remain grayscale for every icon. The website
+mirrors this with class="keep-color" on those icons in index.html.
 
 Run from the repo root:  python3 tools/generate-bw-icons.py
 """
@@ -30,6 +34,15 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC_DIR = ROOT / "assets" / "icons"
 OUT_DIR = SRC_DIR / "bw"
 SPRITE_DIR = OUT_DIR / "sprites"
+
+# Icons the owner marked to stay in colour: no grayscale filter in the
+# README sprites, and class="keep-color" (filter: none) on the website.
+# Every other icon is black & white. Keep the two in sync: KEEP_COLOR
+# here == .keep-color <img>s in index.html.
+KEEP_COLOR = {
+    "python", "js", "html", "css", "c", "cpp",
+    "firebase", "supabase", "git", "github",
+}
 
 # Original icon geometry (matches the skillicons.dev rows in README.md):
 # every source icon is a 256x256 tile, displayed at 48px.
@@ -116,19 +129,23 @@ def make_sprite(slugs: list, perline: int) -> str:
     rows = (len(slugs) + perline - 1) // perline
     width = cols * ICON_PX + (cols - 1) * GAP_PX
     height = rows * ICON_PX + (rows - 1) * GAP_PX
-    cells = []
+    grey_cells = []   # filtered (black & white)
+    color_cells = []  # KEEP_COLOR icons: placed outside the filter, original colours
     for i, slug in enumerate(slugs):
         x = (i % perline) * (ICON_PX + GAP_PX)
         y = (i // perline) * (ICON_PX + GAP_PX)
         fragment = prefixed(inner_content((SRC_DIR / f"{slug}.svg").read_text()), slug)
-        cells.append(f'<g transform="translate({x},{y}) scale({SCALE})">{fragment}</g>')
+        cell = f'<g transform="translate({x},{y}) scale({SCALE})">{fragment}</g>'
+        (color_cells if slug in KEEP_COLOR else grey_cells).append(cell)
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" fill="none">'
         '<defs><filter id="bw" x="-10%" y="-10%" width="120%" height="120%">'
         '<feColorMatrix type="saturate" values="0"/></filter></defs>'
         '<g filter="url(#bw)">'
-        + "".join(cells)
+        + "".join(grey_cells)
+        + "</g><g>"
+        + "".join(color_cells)
         + "</g></svg>\n"
     )
 
