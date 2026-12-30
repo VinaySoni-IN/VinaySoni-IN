@@ -106,10 +106,10 @@ I actively work with modern cloud platforms to build reliable, efficient, and sc
 <br/>
 
 <p>
-  <img src="./assets/icons/aws.svg" alt="AWS" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/gcp.svg" alt="Google Cloud" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/azure.svg" alt="Azure" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/firebase.svg" alt="Firebase" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/aws.svg" alt="AWS" width="48" height="48">
+  <img src="./assets/icons/bw/gcp.svg" alt="Google Cloud" width="48" height="48">
+  <img src="./assets/icons/bw/azure.svg" alt="Azure" width="48" height="48">
+  <img src="./assets/icons/bw/firebase.svg" alt="Firebase" width="48" height="48">
 </p>
 
 <br/>
@@ -118,12 +118,12 @@ I actively work with modern cloud platforms to build reliable, efficient, and sc
 <br/>
 
 <p>
-  <img src="./assets/icons/sqlite.svg" alt="SQLite" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/supabase.svg" alt="Supabase" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/mongodb.svg" alt="MongoDB" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/postgres.svg" alt="PostgreSQL" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/mysql.svg" alt="MySQL" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/firebase.svg" alt="Firebase" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/sqlite.svg" alt="SQLite" width="48" height="48">
+  <img src="./assets/icons/bw/supabase.svg" alt="Supabase" width="48" height="48">
+  <img src="./assets/icons/bw/mongodb.svg" alt="MongoDB" width="48" height="48">
+  <img src="./assets/icons/bw/postgres.svg" alt="PostgreSQL" width="48" height="48">
+  <img src="./assets/icons/bw/mysql.svg" alt="MySQL" width="48" height="48">
+  <img src="./assets/icons/bw/firebase.svg" alt="Firebase" width="48" height="48">
 </p>
 
 </td>
@@ -141,23 +141,23 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 <br/>
 
 <p>
-  <img src="./assets/icons/nodejs.svg" alt="Node.js" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/java.svg" alt="Java" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/python.svg" alt="Python" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/ruby.svg" alt="Ruby" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/cs.svg" alt="C#" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/nodejs.svg" alt="Node.js" width="48" height="48">
+  <img src="./assets/icons/bw/java.svg" alt="Java" width="48" height="48">
+  <img src="./assets/icons/bw/python.svg" alt="Python" width="48" height="48">
+  <img src="./assets/icons/bw/ruby.svg" alt="Ruby" width="48" height="48">
+  <img src="./assets/icons/bw/cs.svg" alt="C#" width="48" height="48">
   <br>
-  <img src="./assets/icons/net.svg" alt=".NET" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/php.svg" alt="PHP" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/go.svg" alt="Go" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/swift.svg" alt="Swift" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/kotlin.svg" alt="Kotlin" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/net.svg" alt=".NET" width="48" height="48">
+  <img src="./assets/icons/bw/php.svg" alt="PHP" width="48" height="48">
+  <img src="./assets/icons/bw/go.svg" alt="Go" width="48" height="48">
+  <img src="./assets/icons/bw/swift.svg" alt="Swift" width="48" height="48">
+  <img src="./assets/icons/bw/kotlin.svg" alt="Kotlin" width="48" height="48">
   <br>
-  <img src="./assets/icons/rust.svg" alt="Rust" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/haskell.svg" alt="Haskell" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/perl.svg" alt="Perl" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/dart.svg" alt="Dart" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/crystal.svg" alt="Crystal" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/rust.svg" alt="Rust" width="48" height="48">
+  <img src="./assets/icons/bw/haskell.svg" alt="Haskell" width="48" height="48">
+  <img src="./assets/icons/bw/perl.svg" alt="Perl" width="48" height="48">
+  <img src="./assets/icons/bw/dart.svg" alt="Dart" width="48" height="48">
+  <img src="./assets/icons/bw/crystal.svg" alt="Crystal" width="48" height="48">
 </p>
 
 <br/>
@@ -169,19 +169,19 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 <br/>
 
 <p>
-  <img src="./assets/icons/js.svg" alt="JavaScript" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/ts.svg" alt="TypeScript" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/html.svg" alt="HTML" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/css.svg" alt="CSS" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/c.svg" alt="C" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/cpp.svg" alt="C++" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/js.svg" alt="JavaScript" width="48" height="48">
+  <img src="./assets/icons/bw/ts.svg" alt="TypeScript" width="48" height="48">
+  <img src="./assets/icons/bw/html.svg" alt="HTML" width="48" height="48">
+  <img src="./assets/icons/bw/css.svg" alt="CSS" width="48" height="48">
+  <img src="./assets/icons/bw/c.svg" alt="C" width="48" height="48">
+  <img src="./assets/icons/bw/cpp.svg" alt="C++" width="48" height="48">
   <br>
-  <img src="./assets/icons/tailwind.svg" alt="Tailwind CSS" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/vue.svg" alt="Vue" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/nuxt.svg" alt="Nuxt" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/mongodb.svg" alt="MongoDB" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/prisma.svg" alt="Prisma" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/docker.svg" alt="Docker" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/tailwind.svg" alt="Tailwind CSS" width="48" height="48">
+  <img src="./assets/icons/bw/vue.svg" alt="Vue" width="48" height="48">
+  <img src="./assets/icons/bw/nuxt.svg" alt="Nuxt" width="48" height="48">
+  <img src="./assets/icons/bw/mongodb.svg" alt="MongoDB" width="48" height="48">
+  <img src="./assets/icons/bw/prisma.svg" alt="Prisma" width="48" height="48">
+  <img src="./assets/icons/bw/docker.svg" alt="Docker" width="48" height="48">
 </p>
 
 <br/>
@@ -191,21 +191,21 @@ My technical expertise covers a broad spectrum of back-end and system-level tech
 <br/>
 
 <p>
-  <img src="./assets/icons/kotlin.svg" alt="Kotlin" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/java.svg" alt="Java" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/gradle.svg" alt="Gradle" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/androidstudio.svg" alt="Android Studio" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/ts.svg" alt="TypeScript" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/js.svg" alt="JavaScript" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/html.svg" alt="HTML" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/kotlin.svg" alt="Kotlin" width="48" height="48">
+  <img src="./assets/icons/bw/java.svg" alt="Java" width="48" height="48">
+  <img src="./assets/icons/bw/gradle.svg" alt="Gradle" width="48" height="48">
+  <img src="./assets/icons/bw/androidstudio.svg" alt="Android Studio" width="48" height="48">
+  <img src="./assets/icons/bw/ts.svg" alt="TypeScript" width="48" height="48">
+  <img src="./assets/icons/bw/js.svg" alt="JavaScript" width="48" height="48">
+  <img src="./assets/icons/bw/html.svg" alt="HTML" width="48" height="48">
   <br>
-  <img src="./assets/icons/css.svg" alt="CSS" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/tailwind.svg" alt="Tailwind CSS" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/react.svg" alt="React" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/nodejs.svg" alt="Node.js" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/vite.svg" alt="Vite" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/git.svg" alt="Git" width="48" height="48" style="filter: grayscale(1);">
-  <img src="./assets/icons/github.svg" alt="GitHub" width="48" height="48" style="filter: grayscale(1);">
+  <img src="./assets/icons/bw/css.svg" alt="CSS" width="48" height="48">
+  <img src="./assets/icons/bw/tailwind.svg" alt="Tailwind CSS" width="48" height="48">
+  <img src="./assets/icons/bw/react.svg" alt="React" width="48" height="48">
+  <img src="./assets/icons/bw/nodejs.svg" alt="Node.js" width="48" height="48">
+  <img src="./assets/icons/bw/vite.svg" alt="Vite" width="48" height="48">
+  <img src="./assets/icons/bw/git.svg" alt="Git" width="48" height="48">
+  <img src="./assets/icons/bw/github.svg" alt="GitHub" width="48" height="48">
 </p>
 
 </td>
