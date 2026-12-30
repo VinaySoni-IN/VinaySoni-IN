@@ -18,6 +18,11 @@ copies after a refresh with:
 python3 tools/generate-bw-icons.py
 ```
 
+`README.md` uses `bw/sprites/<group>.svg` — one sprite image per icon group
+(48px icons, 8px gap, the original skillicons per-line grid), so size and
+alignment match the original rows and scale as a unit on narrow screens.
+The single-icon `bw/<slug>.svg` files are generated too.
+
 On the website (`index.html` + `style.css`) the originals are used directly with
 `.tiles img { filter: grayscale(1); }`.
 
